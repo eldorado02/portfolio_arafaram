@@ -13,7 +13,7 @@ const StarBackground = () => {
     canvas.height = window.innerHeight;
 
     const stars: { x: number; y: number; r: number; speed: number; opacity: number }[] = [];
-    for (let i = 0; i < 120; i++) {
+    for (let i = 0; i < 220; i++) {
       stars.push({
         x: Math.random() * canvas.width,
         y: Math.random() * canvas.height,

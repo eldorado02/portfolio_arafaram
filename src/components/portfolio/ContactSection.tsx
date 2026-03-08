@@ -1,12 +1,11 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 
 const socials = [
-  { icon: Github, label: "GitHub", href: "#" },
-  { icon: Linkedin, label: "LinkedIn", href: "#" },
-  { icon: Mail, label: "Email", href: "#" },
-  { icon: Twitter, label: "Twitter", href: "#" },
+  { icon: Github, label: "GitHub", href: "https://github.com/eldorado02" },
+  { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/andriniaina-elia" },
+  { icon: Mail, label: "Email", href: "mailto:eliarafaramihanta@gmail.com" },
 ];
 
 const ContactSection = () => {
@@ -16,11 +15,13 @@ const ContactSection = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // placeholder
+    const subject = encodeURIComponent(`Portfolio Contact from ${form.name}`);
+    const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\nMessage:\n${form.message}`);
+    window.open(`mailto:eliarafaramihanta@gmail.com?subject=${subject}&body=${body}`, '_blank');
   };
 
   return (
-    <section id="contact" className="py-24 px-6 border-t border-border">
+    <section id="contact" className="py-24 px-6">
       <div ref={ref} className="max-w-[800px] mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}

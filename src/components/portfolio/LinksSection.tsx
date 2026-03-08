@@ -1,13 +1,12 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Github, Linkedin, Mail, Twitter, Gamepad2, ExternalLink } from "lucide-react";
+import { Award, Shield, Swords, Gamepad2, ExternalLink } from "lucide-react";
 
 const links = [
-  { icon: Github, label: "GitHub", href: "https://github.com/", color: "hover:text-foreground" },
-  { icon: Linkedin, label: "LinkedIn", href: "https://linkedin.com/in/", color: "hover:text-[hsl(210,80%,55%)]" },
-  { icon: Gamepad2, label: "CodinGame", href: "https://www.codingame.com/", color: "hover:text-primary" },
-  { icon: Twitter, label: "Twitter / X", href: "https://twitter.com/", color: "hover:text-foreground" },
-  { icon: Mail, label: "Email", href: "mailto:your@email.com", color: "hover:text-destructive" },
+  { icon: Award, label: "Credly", href: "https://www.credly.com/users/andriniaina-elia", color: "hover:text-[hsl(35,100%,55%)]" },
+  { icon: Shield, label: "CryptoHack", href: "https://cryptohack.org/user/A_6564/", color: "hover:text-primary" },
+  { icon: Swords, label: "Codewars", href: "https://www.codewars.com/users/eldorado02", color: "hover:text-destructive" },
+  { icon: Gamepad2, label: "CodinGame", href: "https://www.codingame.com/profile/36887950bf1e6a08a4f9fdd047ce76462425406", color: "hover:text-primary" },
 ];
 
 const LinksSection = () => {
@@ -15,7 +14,7 @@ const LinksSection = () => {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section id="links" className="py-24 px-6 border-t border-border">
+    <section id="links" className="py-24 px-6">
       <div ref={ref} className="max-w-[800px] mx-auto">
         <motion.h2
           initial={{ opacity: 0, y: 20 }}

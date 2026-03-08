@@ -4,19 +4,31 @@ import { useRef } from "react";
 const categories = [
   {
     title: "Languages",
-    items: ["C", "C++", "Python", "JavaScript", "TypeScript", "Shell"],
+    items: ["C", "C++", "Python", "JavaScript", "TypeScript", "Shell", "C#"],
   },
   {
-    title: "Frontend",
-    items: ["React", "Next.js", "Tailwind CSS", "GSAP", "Three.js"],
+    title: "Web & UI",
+    items: ["HTML", "CSS", "React", "Next.js", "Tailwind CSS", "GSAP"],
   },
   {
-    title: "Backend",
-    items: ["Node.js", "Express", "PostgreSQL", "Docker"],
+    title: "Databases & Runtime",
+    items: ["Node.js", "Fastify", "Socket.io", "SQLite", "Prisma"],
+  },
+  {
+    title: "DevOps & Infra",
+    items: ["Docker", "Docker Compose", "Linux", "Nginx"],
+  },
+  {
+    title: "Game Dev",
+    items: ["Unity", "MiniLibX"],
   },
   {
     title: "Tools",
-    items: ["Git", "GitHub", "Linux", "Vim", "VS Code", "Figma"],
+    items: ["Git", "GitHub", "Vim", "VS Code", "Figma", "Make", "Copilot"],
+  },
+  {
+    title: "Soft Skills",
+    items: ["Rigueur & Détail", "Apprentissage rapide", "Autonomie", "Analyse & Résolution", "Gestion de projet", "Adaptabilité", "Résilience"],
   },
 ];
 

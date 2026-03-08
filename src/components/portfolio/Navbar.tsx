@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
-const navLinks = ["Home", "About", "Skills", "Projects", "Certifications", "Links", "Contact"];
+const navLinks = ["Home", "About", "Skills", "Projects", "Certifications", "Competitions", "Links", "Contact"];
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);

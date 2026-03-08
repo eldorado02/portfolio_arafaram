@@ -5,8 +5,8 @@ import StarBackground from "./StarBackground";
 
 const lines = [
   '> Hello, World.',
-  "> I'm a Software Developer",
-  "> Student @ École 42",
+  "> I'm a Junior Developer",
+  "> Student @ Ecole 42 Antananarivo",
 ];
 
 const HeroSection = () => {
@@ -84,9 +84,14 @@ const HeroSection = () => {
           >
             View My Projects
           </button>
-          <button className="px-8 py-3 border border-primary text-primary font-mono font-bold uppercase tracking-wider rounded-md hover:bg-primary/10 transition-colors">
+          <a
+            href="https://drive.google.com/file/d/1yzJBtTWL2R94p_Qgd9GbCGW6QBc7x_PD/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-8 py-3 border border-primary text-primary font-mono font-bold uppercase tracking-wider rounded-md hover:bg-primary/10 transition-colors"
+          >
             Download CV
-          </button>
+          </a>
         </motion.div>
       </div>
 
@@ -94,9 +99,10 @@ const HeroSection = () => {
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 4, duration: 1 }}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 cursor-pointer"
+        onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
       >
-        <ChevronDown className="text-muted-foreground animate-bounce" size={28} />
+        <ChevronDown className="text-muted-foreground animate-bounce hover:text-primary transition-colors" size={28} />
       </motion.div>
     </section>
   );

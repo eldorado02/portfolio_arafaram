@@ -5,6 +5,7 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  base: "/portfolio_arafaram/",
   server: {
     host: "::",
     port: 8080,
@@ -19,3 +20,8 @@ export default defineConfig(({ mode }) => ({
     },
   },
 }));
+
+// scripts
+export const scripts = {
+  deploy: "npm run build && npx gh-pages -d dist",
+};
