@@ -6,7 +6,7 @@ const stats = [
   { label: "42 Projects", value: "15+" },
   { label: "Certifications", value: "12" },
   { label: "Technologies", value: "20+" },
-  { label: "Years Coding", value: "3+" },
+  { label: "Years Coding", value: "2+" },
 ];
 
 const AboutSection = () => {

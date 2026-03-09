@@ -139,7 +139,7 @@ const personalProjects = [
     desc: "This portfolio website — dark hacker aesthetic built with React, Tailwind and Framer Motion.",
     tags: ["React", "Tailwind", "Framer Motion", "TypeScript"],
     featured: true,
-    link: "https://eldorado02.github.io/portfolio_arafaram",
+    link: "https://github.com/eldorado02/portfolio_arafaram",
   },
 ];
 
