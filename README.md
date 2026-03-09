@@ -2,8 +2,6 @@
 
 Personal portfolio website for Elia Andriniaina, Junior Software Developer and student at Ecole 42 Antananarivo.
 
-**Live site:** https://eldorado02.github.io/portfolio_arafaram
-
 ---
 
 ## Tech Stack
