@@ -6,7 +6,7 @@ import StarBackground from "./StarBackground";
 const lines = [
   '> Hello, World.',
   "> I'm a Junior Developer",
-  "> Student @ Ecole 42 Antananarivo",
+  "> Student @ 42 Antananarivo",
 ];
 
 const HeroSection = () => {
@@ -85,7 +85,7 @@ const HeroSection = () => {
             View My Projects
           </button>
           <a
-            href="https://drive.google.com/file/d/1yzJBtTWL2R94p_Qgd9GbCGW6QBc7x_PD/view?usp=sharing"
+            href="https://drive.google.com/file/d/1PrVhXOSaCNUKRroF_CNO0VY8oYEIfxNU/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-3 border border-primary text-primary font-mono font-bold uppercase tracking-wider rounded-md hover:bg-primary/10 transition-colors"

@@ -17,7 +17,7 @@ const projects42: Project42[] = [
     tags: ["C", "Memory Management", "Data Structures"],
     done: true,
     details:
-      "Libft is the very first project at École 42 Antananarivo. The goal is to recode a set of standard C library functions (libc), as well as additional utility functions used throughout the entire 42 curriculum. This project builds a strong foundation in C programming: dynamic memory allocation (malloc, free), string manipulation, linked list operations, and understanding how low-level functions work under the hood. It involves careful handling of edge cases, null pointers, buffer overflows, and Makefile compilation. Every subsequent C project at 42 relies on this custom library, making it the cornerstone of the curriculum.",
+      "Libft is the very first project at 42 Antananarivo. The goal is to recode a set of standard C library functions (libc), as well as additional utility functions used throughout the entire 42 curriculum. This project builds a strong foundation in C programming: dynamic memory allocation (malloc, free), string manipulation, linked list operations, and understanding how low-level functions work under the hood. It involves careful handling of edge cases, null pointers, buffer overflows, and Makefile compilation. Every subsequent C project at 42 relies on this custom library, making it the cornerstone of the curriculum.",
   },
   {
     name: "ft_printf",
@@ -129,7 +129,7 @@ const projects42: Project42[] = [
     tags: ["TypeScript", "React", "Fastify", "Socket.io", "Docker Compose", "SQLite", "Prisma"],
     done: true,
     details:
-      "ft_transcendence is the final and most ambitious project of the 42 common core — a full-stack web application featuring a real-time multiplayer Pong game with matchmaking. It includes OAuth2 user authentication (42 API), JWT token management, two-factor authentication (2FA), a real-time chat system with channels and direct messages, a friend system with online status tracking, match history with statistics and leaderboards, and a physics-based game engine with server-authoritative state using Socket.io for WebSocket communication. The backend is built with Fastify (Node.js) connected to a SQLite database via Prisma ORM, while the frontend uses React with TypeScript. The entire application is containerized and orchestrated with Docker Compose (frontend, backend, database, reverse proxy). This capstone project integrates everything learned throughout the curriculum — networking, security, databases, real-time systems, and software architecture.",
+      "ft_transcendence is the final and most ambitious project of the 42 common core — a full-stack web application featuring a real-time multiplayer Pong game with matchmaking. It includes OAuth2 user authentication (Google), JWT token management, two-factor authentication (2FA), a real-time chat system with channels and direct messages, a friend system with online status tracking, match history with statistics and leaderboards, and a physics-based game engine with server-authoritative state using Socket.io for WebSocket communication. The backend is built with Fastify (Node.js) connected to a SQLite database via Prisma ORM, while the frontend uses React with TypeScript. The entire application is containerized and orchestrated with Docker Compose (frontend, backend, database, reverse proxy). This capstone project integrates everything learned throughout the curriculum — networking, security, databases, real-time systems, and software architecture.",
   },
 ];
 
@@ -315,7 +315,7 @@ const ProjectsSection = () => {
             transition={{ duration: 0.5 }}
             className="text-3xl md:text-4xl font-mono font-bold text-primary text-glow mb-4"
           >
-            {"// Ecole 42 Antananarivo — Projects"}
+            {"// 42 Antananarivo Projects"}
           </motion.h2>
           <p className="text-muted-foreground font-mono text-sm mb-10">
             Click on a project to learn more —{" "}

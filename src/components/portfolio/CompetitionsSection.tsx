@@ -4,7 +4,7 @@ import { Trophy, ExternalLink, Gamepad2, Shield } from "lucide-react";
 
 const competitions = [
   {
-    name: "CTF Océan Indien",
+    name: "Indian Ocean CTF",
     desc: "Capture The Flag cybersecurity competition in the Indian Ocean region. Challenges covering cryptography, reverse engineering, web exploitation, forensics, and more.",
     icon: Shield,
     tags: ["Cybersecurity", "CTF"],
@@ -13,7 +13,7 @@ const competitions = [
   },
   {
     name: "Game Jam 42",
-    desc: "42-hour game jam at École 42 where we built a game from scratch using Unity. Designed, developed, and shipped a complete game — Graveyard 02 — in just 42 hours with a team.",
+    desc: "42-hour game jam at 42 Antananarivo where we built a game from scratch using Unity. Designed, developed, and shipped a complete game - Graveyard 02 - in just 42 hours with a team.",
     icon: Gamepad2,
     tags: ["Unity", "Game Dev", "Team"],
     link: "https://eldorado02.itch.io/graveyard-02",

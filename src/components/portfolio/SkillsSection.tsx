@@ -28,7 +28,7 @@ const categories = [
   },
   {
     title: "Soft Skills",
-    items: ["Rigueur & Détail", "Apprentissage rapide", "Autonomie", "Analyse & Résolution", "Gestion de projet", "Adaptabilité", "Résilience"],
+    items: ["Attention to Detail", "Fast Learner", "Autonomy", "Analysis & Problem Solving", "Project Management", "Adaptability", "Resilience"],
   },
 ];
 

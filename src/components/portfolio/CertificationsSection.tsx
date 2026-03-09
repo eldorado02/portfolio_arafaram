@@ -10,10 +10,10 @@ const certs = [
   { name: "C++ Advanced", issuer: "Cisco", link: "https://www.credly.com/badges/dac21e32-b79f-4099-b015-7fe473324182/linked_in_profile" },
   { name: "HTML Essentials", issuer: "Cisco", link: "https://www.credly.com/badges/72e3a01f-049e-4895-abf8-d4a70d9b8fdf/linked_in_profile" },
   { name: "Make Foundation", issuer: "Make", link: "https://www.credly.com/badges/ee25205e-e792-4957-b29d-816050d05b72/linked_in_profile" },
-  { name: "Python Avancé", issuer: "LinkedIn Learning", link: "https://lnkd.in/es79JGCH" },
-  { name: "Certificat C", issuer: "CodinGame", link: "https://www.codingame.com/certification/5NPimO5cCxF-ZjRP2tdR1w" },
-  { name: "Certificat C++", issuer: "CodinGame", link: "https://www.codingame.com/certification/ovo714FqC71NY2IR8_ajQQ" },
-  { name: "Certificat Python", issuer: "CodinGame", link: "https://www.codingame.com/certification/jKESQWS6JX4-DYxuehphtw" },
+  { name: "Python Advanced", issuer: "LinkedIn Learning", link: "https://lnkd.in/es79JGCH" },
+  { name: "C Certificate", issuer: "CodinGame", link: "https://www.codingame.com/certification/5NPimO5cCxF-ZjRP2tdR1w" },
+  { name: "C++ Certificate", issuer: "CodinGame", link: "https://www.codingame.com/certification/ovo714FqC71NY2IR8_ajQQ" },
+  { name: "Python Certificate", issuer: "CodinGame", link: "https://www.codingame.com/certification/jKESQWS6JX4-DYxuehphtw" },
   { name: "English Certificate B2", issuer: "EF SET", link: "https://cert.efset.org/en/rMEUsA" },
 ];
 

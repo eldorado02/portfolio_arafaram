@@ -1,6 +1,6 @@
 # Portfolio — Elia Andriniaina (eldorado02)
 
-Personal portfolio website for Elia Andriniaina, Junior Software Developer and student at Ecole 42 Antananarivo.
+Personal portfolio website for Elia Andriniaina, Junior Software Developer and student at 42 Antananarivo.
 
 **Live Demo:** [arafaram6564.vercel.app](https://arafaram6564.vercel.app/)
 
@@ -22,10 +22,10 @@ Personal portfolio website for Elia Andriniaina, Junior Software Developer and s
 - Animated terminal-style hero section with typewriter effect
 - About Me section with stats
 - Tech Stack section (Languages, Web & UI, Runtime, DevOps, Game Dev, Soft Skills)
-- Ecole 42 Antananarivo projects with clickable detail modals
+- 42 Antananarivo projects with clickable detail modals
 - Personal projects section
 - Certifications with verification links (Credly, CodinGame, EF SET...)
-- Competitions section (CTF Ocean Indien, Game Jam 42)
+- Competitions section (Indian Ocean CTF, Game Jam 42)
 - Links section (Credly, CryptoHack, Codewars, CodinGame)
 - Contact form with direct mailto integration
 - Star background canvas animation
@@ -78,5 +78,5 @@ src/
 ## Contact
 
 **Email:** eliarafaramihanta@gmail.com  
-**School:** [Ecole 42 Antananarivo](https://42antananarivo.mg/)  
+**School:** [42 Antananarivo](https://42antananarivo.mg/)  
 **Credly:** [credly.com/users/andriniaina-elia](https://www.credly.com/users/andriniaina-elia)

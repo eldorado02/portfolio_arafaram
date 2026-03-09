@@ -32,14 +32,14 @@ const AboutSection = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <p className="text-foreground leading-relaxed mb-4">
-              I'm a passionate <span className="text-primary font-mono font-semibold">Junior Software Developer</span> and student at{" "}
-              <a href="https://42antananarivo.mg/" target="_blank" rel="noopener noreferrer" className="text-primary font-mono font-semibold hover:underline">Ecole 42 Antananarivo</a>, passionate about systems programming, algorithms, cybersecurity, cryptography, data, and AI. Trained through project-based learning, I develop a strong technical expertise while constantly seeking new challenges.
+              I'm a <span className="text-primary font-mono font-semibold">Junior Software Developer</span> and student at{" "}
+              <a href="https://42antananarivo.mg/" target="_blank" rel="noopener noreferrer" className="text-primary font-mono font-semibold hover:underline">42 Antananarivo</a>, highly interested in systems programming, algorithms, cybersecurity, cryptography, data, and AI. Through project-based learning, I continue to build strong technical expertise and practical experience.
             </p>
             <p className="text-foreground leading-relaxed mb-4">
-              From low-level C/C++ systems programming to software architecture and automation, I thrive on solving complex problems and building elegant solutions. My journey through 42's curriculum has given me deep understanding of systems programming, algorithms, and software design.
+              From low-level C/C++ systems programming to software architecture and automation, I enjoy solving complex problems and building elegant solutions. My journey through the 42 curriculum has given me a deep understanding of systems programming, algorithms, and software design.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              When I'm not coding, you'll find me participating in CTF competitions, game jams, solving challenges on CodinGame and Codewars, or diving into new technologies and cybersecurity challenges.
+              When I'm not coding, you'll find me participating in CTF competitions and game jams, solving challenges on CodinGame and Codewars, or exploring new technologies in cybersecurity.
             </p>
           </motion.div>
 
@@ -61,7 +61,7 @@ const AboutSection = () => {
                 <p className="mb-1"><span className="text-primary">$</span> cat about.txt</p>
                 <p className="text-muted-foreground mb-3">───────────────</p>
                 <p><span className="text-primary">name:</span> Elia Andriniaina</p>
-                <p><span className="text-primary">school:</span> <a href="https://42antananarivo.mg/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">Ecole 42 Antananarivo</a></p>
+                <p><span className="text-primary">school:</span> <a href="https://42antananarivo.mg/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">42 Antananarivo</a></p>
                 <p><span className="text-primary">focus:</span> Software Development</p>
                 <p><span className="text-primary">status:</span> <span className="text-accent">Active ●</span></p>
                 <p className="mt-3"><span className="text-primary">$</span> <span className="cursor-blink">▊</span></p>

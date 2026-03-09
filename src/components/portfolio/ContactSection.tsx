@@ -1,11 +1,12 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Github, Linkedin, Mail, Phone } from "lucide-react";
 
 const socials = [
   { icon: Github, label: "GitHub", href: "https://github.com/eldorado02" },
   { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/andriniaina-elia" },
   { icon: Mail, label: "Email", href: "mailto:eliarafaramihanta@gmail.com" },
+  { icon: Phone, label: "Phone", href: "tel:+261349244285" },
 ];
 
 const ContactSection = () => {
