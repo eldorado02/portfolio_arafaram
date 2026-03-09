@@ -4,7 +4,7 @@ import { useRef } from "react";
 const categories = [
   {
     title: "Languages",
-    items: ["C", "C++", "Python", "JavaScript", "TypeScript", "Shell", "C#"],
+    items: ["C", "C++", "Python", "JavaScript", "TypeScript", "Shell"],
   },
   {
     title: "Web & UI",
