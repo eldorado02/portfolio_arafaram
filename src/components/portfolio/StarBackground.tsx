@@ -1,7 +1,31 @@
-import { useEffect, useRef, useCallback } from "react";
+import { useEffect, useRef, useCallback, useLayoutEffect } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const StarBackground = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
+
+  // Parallax effect on scroll
+  useLayoutEffect(() => {
+    if (!canvasRef.current) return;
+
+    const ctx = gsap.context(() => {
+      gsap.to(canvasRef.current, {
+        yPercent: 30,
+        ease: "none",
+        scrollTrigger: {
+          trigger: "body",
+          start: "top top",
+          end: "bottom top",
+          scrub: 0.5,
+        },
+      });
+    });
+
+    return () => ctx.revert();
+  }, []);
 
   const draw = useCallback(() => {
     const canvas = canvasRef.current;

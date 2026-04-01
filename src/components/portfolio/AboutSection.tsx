@@ -1,17 +1,19 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-
-const stats = [
-  { label: "42 Projects", value: "15+" },
-  { label: "Certifications", value: "12" },
-  { label: "Technologies", value: "20+" },
-  { label: "Years Coding", value: "2+" },
-];
+import { useTranslation, Trans } from "react-i18next";
 
 const AboutSection = () => {
+  const { t } = useTranslation();
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
+
+  const stats = [
+    { label: t("about.stats.projects"), value: "15+" },
+    { label: t("about.stats.certifications"), value: "12" },
+    { label: t("about.stats.technologies"), value: "20+" },
+    { label: t("about.stats.yearsCoding"), value: "2+" },
+  ];
 
   return (
     <section id="about" className="py-24 px-6">
@@ -22,7 +24,7 @@ const AboutSection = () => {
           transition={{ duration: 0.5 }}
           className="text-3xl md:text-4xl font-mono font-bold text-primary text-glow mb-12"
         >
-          {"// About Me"}
+          {t("about.title")}
         </motion.h2>
 
         <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -32,14 +34,16 @@ const AboutSection = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
             <p className="text-foreground leading-relaxed mb-4">
-              I'm a <span className="text-primary font-mono font-semibold">Junior Software Developer</span> and student at{" "}
-              <a href="https://42antananarivo.mg/" target="_blank" rel="noopener noreferrer" className="text-primary font-mono font-semibold hover:underline">42 Antananarivo</a>, highly interested in systems programming, algorithms, cybersecurity, cryptography, data, and AI. Through project-based learning, I continue to build strong technical expertise and practical experience.
+              <Trans i18nKey="about.paragraph1">
+                I'm a <span className="text-primary font-mono font-semibold">Junior Software Developer</span> and student at{" "}
+                <a href="https://42antananarivo.mg/" target="_blank" rel="noopener noreferrer" className="text-primary font-mono font-semibold hover:underline">42 Antananarivo</a>, highly interested in systems programming, algorithms, cybersecurity, cryptography, data, and AI. Through project-based learning, I continue to build strong technical expertise and practical experience.
+              </Trans>
             </p>
             <p className="text-foreground leading-relaxed mb-4">
-              From low-level C/C++ systems programming to software architecture and automation, I enjoy solving complex problems and building elegant solutions. My journey through the 42 curriculum has given me a deep understanding of systems programming, algorithms, and software design.
+              {t("about.paragraph2")}
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              When I'm not coding, you'll find me participating in CTF competitions and game jams, solving challenges on CodinGame and Codewars, or exploring new technologies in cybersecurity.
+              {t("about.paragraph3")}
             </p>
           </motion.div>
 
@@ -55,15 +59,15 @@ const AboutSection = () => {
                 <span className="w-3 h-3 rounded-full bg-destructive" />
                 <span className="w-3 h-3 rounded-full bg-primary" />
                 <span className="w-3 h-3 rounded-full bg-secondary" />
-                <span className="ml-2 font-mono text-xs text-muted-foreground">profile.sh</span>
+                <span className="ml-2 font-mono text-xs text-muted-foreground">{t("about.profile.profileFile")}</span>
               </div>
               <div className="p-6 font-mono text-sm text-secondary">
-                <p className="mb-1"><span className="text-primary">$</span> cat about.txt</p>
+                <p className="mb-1"><span className="text-primary">$</span> {t("about.profile.cat")}</p>
                 <p className="text-muted-foreground mb-3">───────────────</p>
-                <p><span className="text-primary">name:</span> Elia Andriniaina</p>
-                <p><span className="text-primary">school:</span> <a href="https://42antananarivo.mg/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">42 Antananarivo</a></p>
-                <p><span className="text-primary">focus:</span> Software Development</p>
-                <p><span className="text-primary">status:</span> <span className="text-accent">Active ●</span></p>
+                <p><span className="text-primary">{t("about.profile.name")}</span> {t("about.profile.nameValue")}</p>
+                <p><span className="text-primary">{t("about.profile.school")}</span> <a href="https://42antananarivo.mg/" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">42 Antananarivo</a></p>
+                <p><span className="text-primary">{t("about.profile.focus")}</span> {t("about.profile.focusValue")}</p>
+                <p><span className="text-primary">{t("about.profile.status")}</span> <span className="text-accent">{t("about.profile.statusValue")}</span></p>
                 <p className="mt-3"><span className="text-primary">$</span> <span className="cursor-blink">▊</span></p>
               </div>
             </div>

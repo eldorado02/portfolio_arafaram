@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "competitions": "Competitions",
+    "links": "Links",
+    "contact": "Contact"
+  },
+  "hero": {
+    "line1": "> Hello, World.",
+    "line2": "> Data Enthusiast & AI Enthusiast",
+    "line3": "> Transcender @ 42 Antananarivo",
+    "viewProjects": "View My Projects",
+    "downloadCV": "Download CV"
+  },
+  "about": {
+    "title": "// About Me",
+    "paragraph1": "I'm a <1>Data Analyst Enthusiast</1> and <3>AI Engineer Enthusiast</3>, student at 42 Antananarivo having reached the Transcender grade after completing the common core. Passionate about systems programming, cybersecurity, and data/AI, I'm building strong technical expertise while specializing in data analysis, artificial intelligence, and cybersecurity.",
+    "paragraph2": "From low-level C/C++ systems programming to data pipelines and machine learning, I enjoy transforming raw data into actionable insights. My journey at 42 has given me a deep understanding of algorithms, software architecture, and complex problem-solving.",
+    "paragraph3": "When I'm not coding, you'll find me participating in CTF competitions and game jams, solving challenges on CodinGame and Codewars, or exploring new technologies in cybersecurity.",
+    "profile": {
+      "cat": "cat about.txt",
+      "name": "name:",
+      "nameValue": "Elia Andriniaina",
+      "school": "school:",
+      "schoolValue": "42 Antananarivo",
+      "focus": "focus:",
+      "focusValue": "Data & AI | Cybersecurity",
+      "status": "status:",
+      "statusValue": "Active ●",
+      "profileFile": "profile.sh"
+    },
+    "stats": {
+      "projects": "42 Projects",
+      "certifications": "Certifications",
+      "technologies": "Technologies",
+      "yearsCoding": "Years Coding"
+    }
+  },
+  "skills": {
+    "title": "// Tech Stack",
+    "categories": {
+      "languages": "Languages",
+      "webUI": "Web & UI",
+      "databasesRuntime": "Databases & Runtime",
+      "devopsInfra": "DevOps & Infra",
+      "gameDev": "Game Dev",
+      "dataML": "Data, BI & ML",
+      "tools": "Tools",
+      "softSkills": "Soft Skills"
+    },
+    "softSkills": {
+      "attention": "Attention to Detail",
+      "fastLearner": "Fast Learner",
+      "autonomy": "Autonomy",
+      "analysis": "Analysis & Problem Solving",
+      "projectMgmt": "Project Management",
+      "adaptability": "Adaptability",
+      "resilience": "Resilience"
+    }
+  },
+  "projects": {
+    "42Title": "// 42 Antananarivo Projects",
+    "42Subtitle": "Click on a project to learn more —",
+    "personalTitle": "// Personal Projects",
+    "featured": "Featured",
+    "details": "Details",
+    "view": "View",
+    "validated": "Validated",
+    "inProgress": "In Progress",
+    "42": {
+      "libft": {
+        "name": "Libft",
+        "desc": "Custom C function library from scratch",
+        "details": "The first building block of my 42 journey: creating a C function library that serves as the foundation for all subsequent projects. This project taught me memory management, data structures (linked lists, arrays), and low-level programming. Each function is rigorously tested to handle edge cases. This library is reused in all my later C projects."
+      },
+      "ftPrintf": {
+        "name": "ft_printf",
+        "desc": "Recreation of the printf function in C",
+        "details": "Faithful reproduction of the standard C library printf function. This project taught me how to handle variadic functions, type conversions (hexadecimal, pointers, integers), and formatted output. Skills developed: specification analysis, complex case handling, writing reusable code."
+      },
+      "born2beRoot": {
+        "name": "Born2beRoot",
+        "desc": "Linux server administration and security hardening",
+        "details": "Configuration of a Debian virtual machine following security best practices: disk partitioning with encryption, strict password policies, firewall (UFW), secure SSH configuration, and automated monitoring script. This project gave me a solid understanding of Linux system administration and IT security best practices."
+      },
+      "pushSwap": {
+        "name": "push_swap",
+        "desc": "Optimized sorting algorithm with constraints",
+        "details": "Development of an efficient sorting algorithm using two stacks and a limited set of operations. Goal: sort numbers with the minimum possible moves. This project taught me algorithmic complexity analysis, performance optimization, and computational thinking. Result: under 700 operations for 100 numbers."
+      },
+      "pipex": {
+        "name": "Pipex",
+        "desc": "Unix pipe mechanism reproduction",
+        "details": "Recreation of shell pipe behavior (cmd1 | cmd2). This project helped me deeply understand process creation, stream redirection, and inter-process communication. Skills: process management, file descriptor manipulation, error handling in multi-process environments."
+      },
+      "soLong": {
+        "name": "So_long",
+        "desc": "2D game with graphics engine",
+        "details": "Creation of a top-down 2D game where the player collects items and reaches the exit. This project introduced me to graphics programming, keyboard event handling, and pathfinding algorithms for map validation. I learned how to structure a game project and manage graphical resources."
+      },
+      "minishell": {
+        "name": "Minishell",
+        "desc": "Complete command interpreter (shell)",
+        "details": "Team project: building a command terminal similar to Bash. Features: syntax parsing, environment variable management, redirections, pipes, and built-in commands. This project developed my collaborative skills, complex software architecture understanding, and deep knowledge of how operating systems work."
+      },
+      "philosophers": {
+        "name": "Philosophers",
+        "desc": "Concurrent programming and synchronization",
+        "details": "Simulation of the classic dining philosophers problem using threads and mutexes. Each philosopher is a thread that must eat, think, and sleep without causing deadlocks. This project taught me parallel programming, shared resource synchronization, and race condition prevention — essential skills for modern applications."
+      },
+      "netPractice": {
+        "name": "NetPractice",
+        "desc": "Network configuration and IP addressing",
+        "details": "Practical exercises in network configuration: IP addressing, subnet masks, routing tables. This project gave me a solid understanding of TCP/IP networking fundamentals, essential for any developer working with distributed systems or cloud infrastructure."
+      },
+      "cub3D": {
+        "name": "cub3D",
+        "desc": "Wolfenstein-style 3D engine with raycasting",
+        "details": "Creation of a 3D rendering engine inspired by Wolfenstein 3D using raycasting technique. This project combines mathematics (trigonometry, vectors), graphics programming, and performance optimization. I learned to create real-time 3D renders from 2D maps, with texture and collision management."
+      },
+      "cppModules": {
+        "name": "CPP Modules",
+        "desc": "Advanced object-oriented programming in C++",
+        "details": "Series of 10 modules covering modern C++: classes and encapsulation, inheritance, polymorphism, templates, STL (containers, iterators, algorithms). This comprehensive training took me from C to modern C++, with mastery of design patterns and object-oriented software development best practices."
+      },
+      "ftIrc": {
+        "name": "ft_irc",
+        "desc": "Functional IRC chat server",
+        "details": "Team project: development of an IRC server compatible with real clients (irssi, WeeChat). Multi-connection handling, complete IRC protocol (channels, private messages, modes), and authentication. This project taught me advanced network programming, protocol implementation, and real-time server application management."
+      },
+      "webserv": {
+        "name": "Webserv",
+        "desc": "High-performance HTTP/1.1 server",
+        "details": "Creation of a web server similar to Nginx: handling thousands of simultaneous connections, GET/POST/DELETE methods, static files, CGI (PHP, Python), file uploads, and configuration files. This project gave me a deep understanding of the HTTP protocol and modern web server architecture."
+      },
+      "miniRT": {
+        "name": "miniRT",
+        "desc": "3D raytracing rendering engine",
+        "details": "Creation of a raytracing engine rendering photorealistic 3D scenes: spheres, planes, cylinders with Phong lighting, shadows and reflections. This project combines advanced mathematics (linear algebra, geometry), graphics programming, and optimization algorithms. I learned the fundamentals of 3D rendering used in video games and special effects."
+      },
+      "ftTranscendence": {
+        "name": "ft_transcendence",
+        "desc": "Full-stack web app with real-time multiplayer game",
+        "details": "Final common core project: complete web application with real-time multiplayer Pong game. Features: OAuth2 authentication, real-time chat, friend system, matchmaking, statistics and leaderboards. Technologies: React, TypeScript, Fastify, Socket.io, SQLite, Docker. This capstone project integrates all acquired skills: web development, databases, real-time, security, and deployment."
+      }
+    },
+    "personal": {
+      "portfolio": {
+        "name": "Portfolio v2",
+        "desc": "This portfolio website — dark hacker aesthetic with React, Tailwind and Framer Motion."
+      }
+    }
+  },
+  "certifications": {
+    "title": "// Certifications",
+    "verify": "Verify"
+  },
+  "competitions": {
+    "title": "// Competitions",
+    "indianOcean": {
+      "name": "Indian Ocean CTF",
+      "desc": "Capture The Flag cybersecurity competition in the Indian Ocean region. Challenges covering cryptography, reverse engineering, web exploitation, forensics, and more.",
+      "linkLabel": "View Certificate"
+    },
+    "gameJam": {
+      "name": "Game Jam 42",
+      "desc": "42-hour game jam at 42 Antananarivo where we built a game from scratch using Unity. Designed, developed, and shipped a complete game - Graveyard 02 - in just 42 hours with a team.",
+      "linkLabel": "Play the Game"
+    }
+  },
+  "links": {
+    "title": "// Links"
+  },
+  "contact": {
+    "title": "> Let's Connect",
+    "namePlaceholder": "$ enter name...",
+    "emailPlaceholder": "$ enter email...",
+    "messagePlaceholder": "$ enter message...",
+    "sendButton": "Send Message"
+  },
+  "footer": {
+    "builtWith": "Built with React + Tailwind + Framer Motion",
+    "copyright": "All rights reserved",
+    "backToTop": "Back to top"
+  }
+}

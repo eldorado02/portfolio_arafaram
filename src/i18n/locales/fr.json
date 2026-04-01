@@ -1,0 +1,190 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "certifications": "Certifications",
+    "competitions": "Compétitions",
+    "links": "Liens",
+    "contact": "Contact"
+  },
+  "hero": {
+    "line1": "> Bonjour, le Monde.",
+    "line2": "> Data Enthusiast & AI Enthusiast",
+    "line3": "> Transcender @ 42 Antananarivo",
+    "viewProjects": "Voir Mes Projets",
+    "downloadCV": "Télécharger CV"
+  },
+  "about": {
+    "title": "// À Propos de Moi",
+    "paragraph1": "Je suis <1>Data Analyst Enthusiast</1> et <3>AI Engineer Enthusiast</3>, étudiant à 42 Antananarivo ayant atteint le grade Transcender après validation du tronc commun. Passionné par la programmation système, la cybersécurité et la data/IA, je développe une expertise technique solide en me spécialisant progressivement en analyse de données, intelligence artificielle et cybersécurité.",
+    "paragraph2": "De la programmation système bas niveau en C/C++ aux pipelines de données et au machine learning, j'aime transformer des données brutes en insights actionnables. Mon parcours à 42 m'a donné une compréhension approfondie des algorithmes, de l'architecture logicielle et de la résolution de problèmes complexes.",
+    "paragraph3": "Quand je ne code pas, vous me trouverez participant à des compétitions CTF et game jams, résolvant des défis sur CodinGame et Codewars, ou explorant de nouvelles technologies en cybersécurité.",
+    "profile": {
+      "cat": "cat about.txt",
+      "name": "nom :",
+      "nameValue": "Elia Andriniaina",
+      "school": "école :",
+      "schoolValue": "42 Antananarivo",
+      "focus": "focus :",
+      "focusValue": "Data & IA | Cybersécurité",
+      "status": "statut :",
+      "statusValue": "Actif ●",
+      "profileFile": "profile.sh"
+    },
+    "stats": {
+      "projects": "Projets 42",
+      "certifications": "Certifications",
+      "technologies": "Technologies",
+      "yearsCoding": "Années de Code"
+    }
+  },
+  "skills": {
+    "title": "// Stack Technique",
+    "categories": {
+      "languages": "Langages",
+      "webUI": "Web & UI",
+      "databasesRuntime": "Bases de Données & Runtime",
+      "devopsInfra": "DevOps & Infra",
+      "gameDev": "Développement de Jeux",
+      "dataML": "Data, BI & ML",
+      "tools": "Outils",
+      "softSkills": "Compétences Humaines"
+    },
+    "softSkills": {
+      "attention": "Attention aux Détails",
+      "fastLearner": "Apprentissage Rapide",
+      "autonomy": "Autonomie",
+      "analysis": "Analyse & Résolution de Problèmes",
+      "projectMgmt": "Gestion de Projet",
+      "adaptability": "Adaptabilité",
+      "resilience": "Résilience"
+    }
+  },
+  "projects": {
+    "42Title": "// Projets 42 Antananarivo",
+    "42Subtitle": "Cliquez sur un projet pour en savoir plus —",
+    "personalTitle": "// Projets Personnels",
+    "featured": "En Vedette",
+    "details": "Détails",
+    "view": "Voir",
+    "validated": "Validé",
+    "inProgress": "En Cours",
+    "42": {
+      "libft": {
+        "name": "Libft",
+        "desc": "Bibliothèque de fonctions personnalisée en C",
+        "details": "Première brique de mon parcours 42 : création d'une bibliothèque de fonctions en C servant de fondation pour tous les projets suivants. Ce projet m'a permis de maîtriser la gestion de la mémoire, les structures de données (listes chaînées, tableaux) et la programmation bas niveau. Chaque fonction est testée rigoureusement pour gérer les cas limites. Cette bibliothèque est réutilisée dans tous mes projets C ultérieurs."
+      },
+      "ftPrintf": {
+        "name": "ft_printf",
+        "desc": "Recréation de la fonction printf en C",
+        "details": "Reproduction fidèle de la fonction printf de la bibliothèque standard C. Ce projet m'a appris à gérer les fonctions à arguments variables, la conversion de types (hexadécimal, pointeurs, entiers), et le formatage de sortie. Compétences développées : analyse de spécifications, gestion de cas complexes, écriture de code réutilisable."
+      },
+      "born2beRoot": {
+        "name": "Born2beRoot",
+        "desc": "Administration système et sécurisation de serveur Linux",
+        "details": "Configuration d'une machine virtuelle Debian avec les meilleures pratiques de sécurité : partitionnement disque avec chiffrement, politiques de mots de passe strictes, pare-feu (UFW), configuration SSH sécurisée, et script de monitoring automatisé. Ce projet m'a donné une solide compréhension de l'administration système Linux et des bonnes pratiques de sécurité informatique."
+      },
+      "pushSwap": {
+        "name": "push_swap",
+        "desc": "Algorithme de tri optimisé avec contraintes",
+        "details": "Développement d'un algorithme de tri efficace utilisant deux piles et un ensemble limité d'opérations. L'objectif : trier des nombres avec le minimum de mouvements possible. Ce projet m'a enseigné l'analyse de complexité algorithmique, l'optimisation de performance et la pensée computationnelle. Résultat : moins de 700 opérations pour 100 nombres."
+      },
+      "pipex": {
+        "name": "Pipex",
+        "desc": "Reproduction du mécanisme de pipes Unix",
+        "details": "Recréation du comportement des pipes shell (cmd1 | cmd2). Ce projet m'a permis de comprendre en profondeur la création de processus, la redirection de flux, et la communication inter-processus. Compétences : gestion de processus, manipulation de descripteurs de fichiers, gestion d'erreurs dans un environnement multi-processus."
+      },
+      "soLong": {
+        "name": "So_long",
+        "desc": "Jeu 2D avec moteur graphique",
+        "details": "Création d'un jeu 2D en vue de dessus où le joueur doit collecter des objets et atteindre la sortie. Ce projet m'a initié à la programmation graphique, la gestion des événements clavier, et les algorithmes de pathfinding pour valider les cartes. J'ai appris à structurer un projet de jeu et à gérer les ressources graphiques."
+      },
+      "minishell": {
+        "name": "Minishell",
+        "desc": "Interpréteur de commandes (shell) complet",
+        "details": "Projet d'équipe : création d'un terminal de commandes similaire à Bash. Fonctionnalités : analyse syntaxique, gestion des variables d'environnement, redirections, pipes, et commandes intégrées. Ce projet a développé mes compétences en travail collaboratif, architecture logicielle complexe, et compréhension approfondie du fonctionnement d'un système d'exploitation."
+      },
+      "philosophers": {
+        "name": "Philosophers",
+        "desc": "Programmation concurrente et synchronisation",
+        "details": "Simulation du problème classique des philosophes dîneurs utilisant des threads et mutex. Chaque philosophe est un thread qui doit manger, penser et dormir sans provoquer d'interblocage. Ce projet m'a enseigné la programmation parallèle, la synchronisation de ressources partagées, et la prévention des conditions de course — compétences essentielles pour les applications modernes."
+      },
+      "netPractice": {
+        "name": "NetPractice",
+        "desc": "Configuration réseau et adressage IP",
+        "details": "Exercices pratiques de configuration réseau : adressage IP, masques de sous-réseau, tables de routage. Ce projet m'a donné une compréhension solide des fondamentaux du réseau TCP/IP, essentielle pour tout développeur travaillant avec des systèmes distribués ou des infrastructures cloud."
+      },
+      "cub3D": {
+        "name": "cub3D",
+        "desc": "Moteur 3D style Wolfenstein avec raycasting",
+        "details": "Création d'un moteur de rendu 3D inspiré de Wolfenstein 3D utilisant la technique du raycasting. Ce projet combine mathématiques (trigonométrie, vecteurs), programmation graphique, et optimisation de performance. J'ai appris à créer des rendus 3D en temps réel à partir de cartes 2D, avec gestion des textures et des collisions."
+      },
+      "cppModules": {
+        "name": "CPP Modules",
+        "desc": "Programmation orientée objet avancée en C++",
+        "details": "Série de 10 modules couvrant le C++ moderne : classes et encapsulation, héritage, polymorphisme, templates, STL (conteneurs, itérateurs, algorithmes). Cette formation complète m'a fait passer de C à C++ moderne, avec une maîtrise des design patterns et des bonnes pratiques de développement logiciel orienté objet."
+      },
+      "ftIrc": {
+        "name": "ft_irc",
+        "desc": "Serveur de chat IRC fonctionnel",
+        "details": "Projet d'équipe : développement d'un serveur IRC compatible avec les vrais clients (irssi, WeeChat). Gestion de connexions multiples simultanées, protocole IRC complet (channels, messages privés, modes), et authentification. Ce projet m'a appris la programmation réseau avancée, l'implémentation de protocoles, et la gestion d'applications serveur temps réel."
+      },
+      "webserv": {
+        "name": "Webserv",
+        "desc": "Serveur HTTP/1.1 haute performance",
+        "details": "Création d'un serveur web similaire à Nginx : gestion de milliers de connexions simultanées, méthodes GET/POST/DELETE, fichiers statiques, CGI (PHP, Python), uploads de fichiers, et configuration par fichier. Ce projet m'a donné une compréhension profonde du protocole HTTP et de l'architecture des serveurs web modernes."
+      },
+      "miniRT": {
+        "name": "miniRT",
+        "desc": "Moteur de rendu 3D par lancer de rayons",
+        "details": "Création d'un moteur de raytracing rendant des scènes 3D photoréalistes : sphères, plans, cylindres avec éclairage Phong, ombres et réflexions. Ce projet combine mathématiques avancées (algèbre linéaire, géométrie), programmation graphique, et algorithmes d'optimisation. J'ai appris les fondamentaux du rendu 3D utilisés dans les jeux vidéo et les effets spéciaux."
+      },
+      "ftTranscendence": {
+        "name": "ft_transcendence",
+        "desc": "Application web full-stack avec jeu multijoueur temps réel",
+        "details": "Projet final du tronc commun : application web complète avec jeu Pong multijoueur en temps réel. Fonctionnalités : authentification OAuth2, chat temps réel, système d'amis, matchmaking, statistiques et classements. Technologies : React, TypeScript, Fastify, Socket.io, SQLite, Docker. Ce projet capstone intègre toutes les compétences acquises : développement web, bases de données, temps réel, sécurité et déploiement."
+      }
+    },
+    "personal": {
+      "portfolio": {
+        "name": "Portfolio v2",
+        "desc": "Ce site portfolio — esthétique hacker sombre avec React, Tailwind et Framer Motion."
+      }
+    }
+  },
+  "certifications": {
+    "title": "// Certifications",
+    "verify": "Vérifier"
+  },
+  "competitions": {
+    "title": "// Compétitions",
+    "indianOcean": {
+      "name": "Indian Ocean CTF",
+      "desc": "Compétition de cybersécurité Capture The Flag dans la région de l'Océan Indien. Défis couvrant la cryptographie, le reverse engineering, l'exploitation web, la forensique et plus encore.",
+      "linkLabel": "Voir le Certificat"
+    },
+    "gameJam": {
+      "name": "Game Jam 42",
+      "desc": "Game jam de 42 heures à 42 Antananarivo où nous avons créé un jeu from scratch avec Unity. Conception, développement et livraison d'un jeu complet - Graveyard 02 - en seulement 42 heures en équipe.",
+      "linkLabel": "Jouer au Jeu"
+    }
+  },
+  "links": {
+    "title": "// Liens"
+  },
+  "contact": {
+    "title": "> Connectons-nous",
+    "namePlaceholder": "$ entrer nom...",
+    "emailPlaceholder": "$ entrer email...",
+    "messagePlaceholder": "$ entrer message...",
+    "sendButton": "Envoyer Message"
+  },
+  "footer": {
+    "builtWith": "Construit avec React + Tailwind + Framer Motion",
+    "copyright": "Tous droits réservés",
+    "backToTop": "Retour en haut"
+  }
+}

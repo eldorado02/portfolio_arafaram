@@ -1,15 +1,18 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Award, Shield, Swords, Gamepad2, ExternalLink } from "lucide-react";
+import { Award, Shield, Swords, Gamepad2, ExternalLink, BookOpen } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const links = [
   { icon: Award, label: "Credly", href: "https://www.credly.com/users/andriniaina-elia", color: "hover:text-[hsl(35,100%,55%)]" },
+  { icon: BookOpen, label: "DataCamp", href: "https://www.datacamp.com/portfolio/andriniainaelia", color: "hover:text-[hsl(200,100%,50%)]" },
   { icon: Shield, label: "CryptoHack", href: "https://cryptohack.org/user/A_6564/", color: "hover:text-primary" },
   { icon: Swords, label: "Codewars", href: "https://www.codewars.com/users/eldorado02", color: "hover:text-destructive" },
   { icon: Gamepad2, label: "CodinGame", href: "https://www.codingame.com/profile/36887950bf1e6a08a4f9fdd047ce76462425406", color: "hover:text-primary" },
 ];
 
 const LinksSection = () => {
+  const { t } = useTranslation();
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
@@ -22,7 +25,7 @@ const LinksSection = () => {
           transition={{ duration: 0.5 }}
           className="text-3xl md:text-4xl font-mono font-bold text-primary text-glow mb-10"
         >
-          {"// Links"}
+          {t("links.title")}
         </motion.h2>
 
         <div className="grid gap-3">
